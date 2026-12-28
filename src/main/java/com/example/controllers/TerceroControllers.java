@@ -33,7 +33,7 @@ public class TerceroControllers {
 	}
 	
 	@PutMapping("/{id}")
-	public Tercero updateTercero(@PathVariable Long id, Tercero tercero) {
+	public Tercero updateTercero(@PathVariable Long id, @RequestBody Tercero tercero) {
 		tercero.setId(id);
 		return terceroRepository.saveAndFlush(tercero);
 	}
